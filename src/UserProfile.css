@@ -1,0 +1,25 @@
+.profile {
+  display: flex;
+  gap: 50px;
+  padding: 6px;
+  border: 1px solid grey;
+  border-radius: 32px;
+  background-color: azure;
+}
+
+.profile__img {
+  width: 200px;
+  height: 200px;
+  border-radius: 99px;
+}
+
+.profile__info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.profile__mail,
+.profile__bio {
+  color: rgb(104, 104, 104);
+}
